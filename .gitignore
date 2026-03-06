@@ -1,0 +1,11 @@
+
+
+.env
+
+__pycahe__/
+
+venv/
+myenv/
+
+
+.orders_10k.jsonl
